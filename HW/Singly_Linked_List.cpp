@@ -6,7 +6,7 @@ struct Nodo{
     Q value;
     Nodo<Q>* next;
 
-    Nodo():value(0){}
+    Nodo():value(), next(nullptr){}
     Nodo(Q _value): value(_value), next(nullptr){};
 };
 
