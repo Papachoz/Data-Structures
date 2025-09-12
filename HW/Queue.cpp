@@ -2,7 +2,6 @@
 #include <stdexcept>
 using namespace std;
 
-
 template<typename T>
 class Queue{
     private:
